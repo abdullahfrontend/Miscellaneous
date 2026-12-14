@@ -1,5 +1,5 @@
 # This program swaps the values of two variables using a temporary third variable.
-# The temporary variable stores one value while the other variable is reassigned,allowing the values of the two variables to be exchanged.
+# The temporary variable stores one value while the other variable is reassigned, allowing the values of the two variables to be exchanged.
 # Language: Python
 
 a = 2
